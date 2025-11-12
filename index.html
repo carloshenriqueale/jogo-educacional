@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo Educacional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div>
+    <p class="enunciado">Esse site tem como finalidade apresentar o trabalho finado aluno Carlos da Materia de Desenvolviemnte de Software Educacional  </p>
+    <div class="conteiner-texto"><p class="texto">Tendo isso em vista, o currículo pedagógico utilizado foi o de Matemática. <br> Dessa forma, pesquisei jogos que tivessem como principal foco esses conteúdos e, embora existam vários com essa temática, percebi que poucos exploravam mecânicas simples, como correr de um personagem. Por isso, optei por desenvolver um jogo que incluísse esse tipo de mecanismo. </p>
+    </div>
+</div>
+<div class="div-passoapasso">
+    <h1 class="h1">Como jogar?</h1>
+    <p>Ao iniciar o jogo, você poderá se movimentar usando as teclas 'A' e 'D', deslocando-se para a esquerda e para a direita, respectivamente.</p>
+    <p>Para pular, use a barra de espaço.</p>
+    <p>Ao entrar em uma conta, você deverá usar o teclado numérico para digitar o resultado. Após inserir o valor, pressione a tecla Enter para prosseguir e clique com o mouse na letra 'A' no console.</p>
+    <p>Caso aperte o botão 'A' antes do enter e aparecer um teclado de escolha de numero sera necessario que reinicie o jogo!</p>
+</div>
+<div class="div-passoapasso">
+    <p>
+        De começo, você terá 5 vidas, isso não irá mudar. Use essas vidas da primeira jogada para testar os comandos e entender como eles funcionam.
+    </p>
+    <p>
+        Mas lembre-se: não pense que só porque o monstro ficou preso, ele não vai conseguir chegar até você.
+    </p>
+</div>
+
+<a href="#" onclick="abrirJogo()">Abrir Jogo</a>
+
+
+<div id="areaJogo" class="area-jogo"></div>
+
+<script>
+function abrirJogo() {
+  document.getElementById('areaJogo').innerHTML = `
+    <iframe src="https://arcade.makecode.com/S58166-92107-76934-84988" width="100%" height="100%" frameborder="0"></iframe>
+  `;
+}
+</script>
+
+  
+</body>
+</html>
